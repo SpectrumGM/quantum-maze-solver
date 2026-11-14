@@ -34,8 +34,3 @@ Optimal iterations = floor(π/4 × √8) = 2
 ```
 
 ---
-
-## Setup
-
-```bash
-
