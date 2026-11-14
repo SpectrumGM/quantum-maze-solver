@@ -38,8 +38,4 @@ Optimal iterations = floor(π/4 × √8) = 2
 ## Setup
 
 ```bash
-pip install qiskit qiskit-aer qiskit-ibm-runtime matplotlib
-python3 quantum_maze_solver.py
-```
 
----
