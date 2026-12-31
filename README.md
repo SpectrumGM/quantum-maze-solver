@@ -27,7 +27,7 @@ Verified Job IDs: `d6nlcb69td6c73aobrog` · `d6nlnb43pels73a1qktg`
 Grover's algorithm amplifies the correct state `|001⟩` (down → down → right) out of 8 possibilities.
 
 ```
-Classical BFS:  checks paths one by one  →  O(N)
+BFS:  checks paths one by one  →  O(N)
 Grover:         amplifies correct path   →  O(√N)
 
 Optimal iterations = floor(π/4 × √8) = 2
